@@ -10,10 +10,23 @@
 </p>
 
 <p align="center">
+  <a href="https://getziri.com"><img alt="Launching 2027" src="https://img.shields.io/badge/launching-2027-f3e37a?style=flat-square&labelColor=0f1a3a"></a>
   <img alt="Status: in development" src="https://img.shields.io/badge/status-in%20development-c6f36b?style=flat-square&labelColor=0f1a3a">
   <img alt="License: AGPL-3.0 planned" src="https://img.shields.io/badge/license-AGPL--3.0%20planned-f3e37a?style=flat-square&labelColor=0f1a3a">
   <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-8fd6e8?style=flat-square&labelColor=0f1a3a">
   <img alt="Runs on AWS" src="https://img.shields.io/badge/runs%20on-your%20own%20AWS-8fd6e8?style=flat-square&labelColor=0f1a3a">
+</p>
+
+<h3 align="center"><a href="https://getziri.com">getziri.com</a>: watch the video and get launch news</h3>
+
+<p align="center">
+  <a href="https://getziri.com"><img src="docs/assets/ziri-poster.jpg" alt="Watch the Ziri video at getziri.com" width="260"></a>
+</p>
+
+<p align="center">
+  Download the video to repost:
+  <a href="https://getziri.com/media/ziri-vertical.mp4">vertical (TikTok, Reels, Shorts)</a> ·
+  <a href="https://getziri.com/media/ziri-landscape.mp4">landscape (YouTube)</a>
 </p>
 
 <p align="center">
@@ -156,10 +169,10 @@ Ziri is a little firefly who glows her own way. Every time she starts to shine, 
 
 Ziri, the platform, is that sky for creators: free, open source, and yours to keep.
 
-**Help keep Ziri glowing.** Ziri is free and always will be. If it helps you, you can give a small donation (coming soon), or simply repost the Ziri video. Either one helps more creators find their own sky.
+**Help keep Ziri glowing.** Ziri is free and always will be. If it helps you, you can give a small donation (coming soon), or simply repost the [Ziri video](https://getziri.com). Either one helps more creators find their own sky.
 
 ---
 
 <p align="center">
-  <sub>The code is private while in development.</sub>
+  <sub><a href="https://getziri.com">getziri.com</a> · The code is private while in development.</sub>
 </p>
