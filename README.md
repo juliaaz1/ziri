@@ -34,7 +34,7 @@ Creators pay every month to rent a storefront on someone else's platform, and th
 | Who owns your fans and content | The platform | You |
 | Your own phone app | Extra cost, or not offered | Included, listed under your own name |
 | Can be shut down or changed under you | Yes | No. It runs in your own account |
-| Source code | Closed | Open |
+| Source code | Closed | Open once released |
 
 ## Features
 
