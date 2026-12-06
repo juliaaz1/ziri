@@ -97,6 +97,7 @@ body.is-joined form[data-signup] { display: none; }
 .downloads { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 16px; }
 .downloads a { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--text); border: 1px solid var(--line); background: var(--panel); border-radius: 99px; padding: 8px 14px; font-size: 14.5px; font-weight: 500; }
 .downloads a:hover { border-color: var(--lime); }
+.downloads a.ready { background: var(--lime); color: var(--night); border-color: var(--lime); font-weight: 700; }
 .downloads svg { width: 16px; height: 16px; flex: none; }
 .player .caption { text-align: center; color: var(--muted); font-size: 14px; margin: 10px 0 0; }
 
@@ -411,6 +412,53 @@ footer a { color: var(--muted); }
   var source = video.querySelector("source");
   source.addEventListener("error", noVideo);
   video.addEventListener("error", noVideo);
+
+  var probe = typeof File === "function" ? new File([""], "probe.mp4", { type: "video/mp4" }) : null;
+  var touch = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+  var canShareFiles = !!(touch && probe && navigator.canShare && navigator.share && navigator.canShare({ files: [probe] }));
+  if (canShareFiles) {
+    document.querySelector(".player .caption").textContent = "Tap a button, then Save or share video. On iPhone, choose Save Video to add it to Photos.";
+    document.querySelectorAll("#downloads a").forEach(function (a) {
+      var label = a.lastChild;
+      var original = label.textContent;
+      var file = null;
+      var busy = false;
+      a.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (file) {
+          navigator.share({ files: [file], title: "Ziri", text: "Ziri: your own creator platform. getziri.com" }).catch(function () {});
+          return;
+        }
+        if (busy) return;
+        busy = true;
+        label.textContent = " Preparing video...";
+        fetch(a.href).then(function (r) {
+          if (!r.ok || !r.body) throw new Error("download failed");
+          var total = Number(r.headers.get("content-length")) || 0;
+          var reader = r.body.getReader();
+          var chunks = [];
+          var got = 0;
+          function pump() {
+            return reader.read().then(function (step) {
+              if (step.done) return;
+              chunks.push(step.value);
+              got += step.value.length;
+              if (total) label.textContent = " Preparing video... " + Math.round(got * 100 / total) + "%";
+              return pump();
+            });
+          }
+          return pump().then(function () {
+            file = new File(chunks, a.getAttribute("download"), { type: "video/mp4" });
+            label.textContent = " Save or share video";
+            a.classList.add("ready");
+          });
+        }).catch(function () {
+          label.textContent = original;
+          window.location.href = a.href;
+        }).then(function () { busy = false; });
+      });
+    });
+  }
 
   var params = new URLSearchParams(location.search);
   var notice = document.getElementById("notice");
