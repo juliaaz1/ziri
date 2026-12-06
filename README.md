@@ -17,12 +17,31 @@
 </p>
 
 <p align="center">
+  <a href="#the-problem">The problem</a> ·
   <a href="#why-ziri">Why Ziri</a> ·
   <a href="#features">Features</a> ·
   <a href="#how-it-works">How it works</a>
 </p>
 
 ---
+
+## The problem
+
+Once you get popular as a creator, your world ends up scattered. Short videos live on one app, long videos on another, courses on a course site, merch in a separate shop, paid content behind yet another subscription, and your community somewhere else again. Each platform owns a slice of your audience, takes its own fee and decides who sees your work.
+
+Your fans have to chase you across all of them, and you never really get to know them in one place.
+
+**Ziri brings everything together in one place that's yours:**
+
+| What | In Ziri |
+|---|---|
+| Courses | Self-paced video lessons fans buy once and keep |
+| Merch | Shipped by you, or printed on demand |
+| Long and short videos | Posted once, in your own app |
+| Paid content | Downloads, members-only posts and monthly memberships |
+| Calls and events | One-on-one paid calls, concerts, live streams and meet and greets |
+| Your community | Fans comment, like, post, make friends and show up for your events |
+| Your email list | Reach fans directly, with no algorithm in between |
 
 ## Why Ziri
 
