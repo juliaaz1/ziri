@@ -219,7 +219,7 @@ footer a { color: var(--muted); }
       <div class="player">
         <div class="phone">
           <video id="ziri-video" controls playsinline preload="metadata" poster="docs/assets/ziri-poster.jpg">
-            <source src="media/ziri-vertical.mp4" type="video/mp4">
+            <source src="media/ziri-web.mp4" type="video/mp4">
           </video>
           <img id="ziri-fallback" src="docs/assets/ziri-banner.jpg" alt="Ziri the firefly" hidden>
         </div>
@@ -411,8 +411,6 @@ footer a { color: var(--muted); }
   var source = video.querySelector("source");
   source.addEventListener("error", noVideo);
   video.addEventListener("error", noVideo);
-  if (video.networkState === 3) noVideo();
-  window.addEventListener("load", function () { if (video.networkState === 3 || video.readyState === 0 && video.error) noVideo(); });
 
   var params = new URLSearchParams(location.search);
   var notice = document.getElementById("notice");
