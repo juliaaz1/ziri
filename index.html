@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziri: your own creator platform</title>
+<meta name="description" content="Ziri is a free, open-source alternative to Kajabi and Stan Store. Your audience. Your data. No algorithm. No subscription cost.">
+<meta property="og:title" content="Ziri: your own creator platform">
+<meta property="og:description" content="A free, open-source alternative to Kajabi and Stan Store. Your audience. Your data. No algorithm.">
+<meta property="og:image" content="docs/assets/ziri-banner.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --night: #0b1430;
+  --night-2: #111d42;
+  --panel: #13214a;
+  --line: #24356b;
+  --lime: #c6f36b;
+  --sky: #8fd6e8;
+  --glow: #f3e37a;
+  --text: #dfe4f2;
+  --muted: #a7b1cf;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background:
+    radial-gradient(2px 2px at 12% 18%, rgba(243,227,122,.7), transparent 60%),
+    radial-gradient(2px 2px at 82% 34%, rgba(198,243,107,.6), transparent 60%),
+    radial-gradient(2px 2px at 64% 72%, rgba(243,227,122,.5), transparent 60%),
+    radial-gradient(2px 2px at 24% 88%, rgba(198,243,107,.5), transparent 60%),
+    linear-gradient(180deg, var(--night) 0%, var(--night-2) 60%, var(--night) 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+a { color: var(--sky); }
+a:focus-visible, button:focus-visible { outline: 2px solid var(--glow); outline-offset: 3px; }
+.banner { display: block; width: 100%; max-width: 1400px; margin: 0 auto; height: auto; }
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 16px; }
+nav.top {
+  position: sticky; top: 0; z-index: 5;
+  background: rgba(11,20,48,.86); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+}
+nav.top .wrap { display: flex; gap: 22px; align-items: center; height: 56px; overflow-x: auto; }
+nav.top .brand { font-weight: 800; color: var(--lime); text-decoration: none; font-size: 20px; margin-right: auto; }
+nav.top a.link { color: var(--muted); text-decoration: none; font-size: 15px; white-space: nowrap; }
+nav.top a.link:hover { color: var(--text); }
+.intro { text-align: center; padding: 40px 0 8px; }
+.intro p { margin: 6px auto; max-width: 680px; }
+.intro .lead { font-size: 22px; font-weight: 700; color: var(--text); }
+.intro .tag { font-size: 20px; font-weight: 700; color: var(--lime); }
+section { padding: 48px 0 8px; }
+h2 { font-size: 32px; line-height: 1.2; margin: 0 0 16px; color: var(--lime); font-weight: 800; }
+h3 { font-size: 20px; margin: 28px 0 10px; color: var(--sky); }
+p { max-width: 72ch; }
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 18px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+.card b { display: block; color: var(--glow); margin-bottom: 4px; }
+.card span { color: var(--muted); font-size: 15px; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 16px; }
+th, td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--sky); font-weight: 700; }
+td:first-child { color: var(--muted); }
+td.ziri { color: var(--lime); font-weight: 500; }
+.table-scroll { overflow-x: auto; }
+.features { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.features ul { list-style: none; padding: 0; margin: 0; }
+.features li { padding: 7px 0 7px 26px; position: relative; color: var(--text); font-size: 15.5px; }
+.features li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--muted); }
+.features .built li::before { background: var(--lime); border-color: var(--lime); box-shadow: 0 0 10px var(--lime); }
+.pill { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 99px; margin-bottom: 10px; }
+.pill.built { background: rgba(198,243,107,.15); color: var(--lime); }
+.pill.r1 { background: rgba(143,214,232,.15); color: var(--sky); }
+.pill.r2 { background: rgba(243,227,122,.15); color: var(--glow); }
+ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 18px 0 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
+ol.steps li { counter-increment: s; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; position: relative; }
+ol.steps li::before { content: counter(s); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--lime); color: var(--night); font-weight: 800; margin-bottom: 10px; box-shadow: 0 0 14px rgba(198,243,107,.6); }
+ol.steps b { display: block; color: var(--text); }
+ol.steps span { color: var(--muted); font-size: 14.5px; display: block; margin-top: 4px; }
+ol.steps em { color: var(--glow); font-style: normal; font-size: 13.5px; display: block; margin-top: 8px; }
+.arch { margin-top: 18px; }
+.arch .outside { display: flex; justify-content: center; }
+.arch .node { background: var(--night); border: 2px solid var(--lime); border-radius: 12px; padding: 10px 14px; text-align: center; font-size: 14.5px; box-shadow: 0 0 12px rgba(198,243,107,.18); }
+.arch .node b { display: block; color: var(--text); font-size: 15.5px; }
+.arch .node span { color: var(--muted); }
+.arch .node.ext { border-color: var(--sky); box-shadow: 0 0 12px rgba(143,214,232,.2); }
+.arch .down { width: 2px; height: 26px; background: var(--glow); margin: 0 auto; position: relative; }
+.arch .down::after { content: ""; position: absolute; left: -5px; bottom: -2px; border: 6px solid transparent; border-top-color: var(--glow); }
+.arch .account { border: 2px dashed var(--glow); border-radius: 18px; padding: 16px; background: rgba(19,33,74,.6); }
+.arch .account > p { margin: 0 0 12px; text-align: center; color: var(--glow); font-weight: 700; max-width: none; }
+.arch .row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.arch .row + .row { margin-top: 12px; }
+.note { color: var(--muted); font-size: 15px; }
+.story { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
+.story p { margin: 0 0 12px; }
+footer { padding: 48px 0 40px; text-align: center; color: var(--muted); font-size: 14px; }
+footer a { color: var(--muted); }
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  h2 { font-size: 26px; }
+  .intro .lead { font-size: 19px; }
+  .intro .tag { font-size: 17px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Sections">
+  <div class="wrap">
+    <a class="brand" href="#top">Ziri</a>
+    <a class="link" href="#problem">The problem</a>
+    <a class="link" href="#why">Why Ziri</a>
+    <a class="link" href="#features">Features</a>
+    <a class="link" href="#how">How it works</a>
+    <a class="link" href="#meet">Meet Ziri</a>
+  </div>
+</nav>
+
+<main id="top">
+  <img class="banner" src="docs/assets/ziri-banner.jpg" alt="Ziri the firefly. Your audience. Your data. No algorithm. The open-source, free creator platform. No subscriptions. No platform fees. Just you and your glow." width="1792" height="592">
+
+  <div class="wrap">
+    <div class="intro">
+      <p class="lead">A free, open-source alternative to Kajabi and Stan Store.</p>
+      <p class="tag">Your audience. Your data. No algorithm. No subscription cost.</p>
+      <p>Your own website and phone app to sell to fans and build a community. No monthly fee. No cut of your sales. No platform that can change the rules on you.</p>
+    </div>
+
+    <section id="problem">
+      <h2>The problem</h2>
+      <p>Once you get popular as a creator, your world ends up scattered. Short videos live on one app, long videos on another, courses on a course site, merch in a separate shop, paid content behind yet another subscription, and your community somewhere else again. Each platform owns a slice of your audience, takes its own fee and decides who sees your work.</p>
+      <p>Your fans have to chase you across all of them, and you never really get to know them in one place.</p>
+      <h3>Ziri brings everything together in one place that's yours</h3>
+      <div class="grid">
+        <div class="card"><b>Courses</b><span>Self-paced video lessons fans buy once and keep</span></div>
+        <div class="card"><b>Merch</b><span>Shipped by you, or printed on demand</span></div>
+        <div class="card"><b>Long and short videos</b><span>Posted once, in your own app</span></div>
+        <div class="card"><b>Paid content</b><span>Downloads, members-only posts and monthly memberships</span></div>
+        <div class="card"><b>Calls and events</b><span>One-on-one paid calls, concerts, live streams and meet and greets</span></div>
+        <div class="card"><b>Your community</b><span>Fans comment, like, post, make friends and show up for your events</span></div>
+        <div class="card"><b>Your email list</b><span>Reach fans directly, with no algorithm in between</span></div>
+      </div>
+    </section>
+
+    <section id="why">
+      <h2>Why Ziri</h2>
+      <p>Creators pay every month to rent a storefront on someone else's platform, and that platform owns the relationship with their fans. Ziri flips that: every creator runs their own copy.</p>
+      <div class="table-scroll">
+        <table>
+          <thead><tr><th></th><th>Typical creator platform</th><th>Ziri</th></tr></thead>
+          <tbody>
+            <tr><td>Monthly fee</td><td>Yes, often rising with your success</td><td class="ziri">None. You pay only AWS running costs, with a cap you set</td></tr>
+            <tr><td>Cut of your sales</td><td>Some platforms take one</td><td class="ziri">None. Payments go straight to your own Stripe</td></tr>
+            <tr><td>Who owns your fans and content</td><td>The platform</td><td class="ziri">You</td></tr>
+            <tr><td>Your own phone app</td><td>Extra cost, or not offered</td><td class="ziri">Included, listed under your own name</td></tr>
+            <tr><td>Can be shut down or changed under you</td><td>Yes</td><td class="ziri">No. It runs in your own account</td></tr>
+            <tr><td>Source code</td><td>Closed</td><td class="ziri">Open once released</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <div class="features">
+        <div class="card built">
+          <span class="pill built">Built and running on a test site</span>
+          <ul>
+            <li>Fan accounts with email sign-in codes, profiles, friends and blocking</li>
+            <li>Separate safety rules for fans under 13, 13 to 17, and adults</li>
+            <li>Creator and fan posts with photos and video, comments and likes</li>
+            <li>Automatic checks on uploaded photos and video before they go live</li>
+            <li>Protected video playback</li>
+            <li>Events with "I'm going", who's going, and change and cancel notices, in each fan's own time zone</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="pill r1">Release 1</span>
+          <ul>
+            <li>Launch button and a friendly setup screen</li>
+            <li>"Try it on your computer" mode</li>
+            <li>Creator dashboard on the web and phone</li>
+            <li>One-link page for your bio</li>
+            <li>Stripe checkout: downloads, discount codes, add-ons and upsells</li>
+            <li>Monthly memberships</li>
+            <li>Fan email list, with a free download for joining</li>
+            <li>Community safety tools</li>
+            <li>Native iPhone and Android apps, with guides</li>
+          </ul>
+        </div>
+        <div class="card">
+          <span class="pill r2">Release 2</span>
+          <ul>
+            <li>Video courses with lessons that unlock over time, quizzes, certificates and payment plans</li>
+            <li>Paid one-on-one calls with Google Calendar sync</li>
+            <li>Merch, shipped yourself or printed on demand through your own Printful</li>
+            <li>Private analytics: totals only, no tracking cookies</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <h3>Setup: about 15 minutes, no coding</h3>
+      <ol class="steps">
+        <li><b>Create free accounts</b><span>Sign up for AWS and Stripe, if you don't have them</span><em>5 to 10 min</em></li>
+        <li><b>Press Launch</b><span>On the Ziri site</span><em>1 click</em></li>
+        <li><b>Approve on AWS's page</b><span>AWS shows what it will build in your account. Press Create</span><em>1 click, then about 10 min</em></li>
+        <li><b>Open your setup link</b><span>Name, logo, photos, colours, social links, Stripe and a monthly spending limit</span><em>5 min</em></li>
+        <li><b>Share your link</b><span>Put it in your bio and start selling</span><em>Done</em></li>
+      </ol>
+      <p class="note">The Launch button and setup screen are being built for release 1. No servers to manage, nothing to install, no code. Updates arrive as one tap on your setup screen. Your own domain and your iPhone and Android apps come with step-by-step guides.</p>
+
+      <h3>What runs in your own AWS account</h3>
+      <div class="arch" role="img" aria-label="Your fans connect to CloudFront in your AWS account, which serves the Ziri app on Lambda and your files on S3. The app uses DynamoDB and SES, uploads are checked automatically, Budgets enforces your spending limit, and checkout goes to your own Stripe account.">
+        <div class="outside"><div class="node ext"><b>Your fans</b><span>web and phone app</span></div></div>
+        <div class="down"></div>
+        <div class="account">
+          <p>Your AWS account</p>
+          <div class="row">
+            <div class="node"><b>CloudFront</b><span>fast, secure delivery worldwide</span></div>
+            <div class="node"><b>Lambda</b><span>the Ziri app, runs only when used</span></div>
+            <div class="node"><b>S3</b><span>photos, videos, downloads</span></div>
+          </div>
+          <div class="row">
+            <div class="node"><b>DynamoDB</b><span>fans, posts, events, orders</span></div>
+            <div class="node"><b>SES</b><span>sign-in codes and fan email</span></div>
+            <div class="node"><b>Upload checker</b><span>screens photos and videos</span></div>
+            <div class="node"><b>Budgets</b><span>your monthly spending limit</span></div>
+          </div>
+        </div>
+        <div class="down"></div>
+        <div class="outside"><div class="node ext"><b>Your Stripe account</b><span>payments go straight to you</span></div></div>
+      </div>
+      <p>Every part is a pay-as-you-go AWS service that sits idle at almost no cost when nobody is visiting and grows automatically when you go viral. There is no server running around the clock. Small creators pay a few dollars a month, and the spending limit you set keeps the bill from surprising you.</p>
+      <p>Nobody in between ever sees your fans, money or content, and nobody can switch your app off.</p>
+    </section>
+
+    <section id="meet">
+      <h2>Meet Ziri</h2>
+      <div class="story">
+        <p>Ziri is a little firefly who glows her own way. Every time she starts to shine, someone puts her in a jar: a platform that owns her light, takes a cut of every glow and decides who gets to see it. One day Ziri breaks out and finds her own sky, where her light is hers and her friends can find her anytime.</p>
+        <p>Ziri, the platform, is that sky for creators: free, open source, and yours to keep.</p>
+        <p><b style="color: var(--glow)">Help keep Ziri glowing.</b> Ziri is free and always will be. If it helps you, you can give a small donation (coming soon), or simply repost the Ziri video. Either one helps more creators find their own sky.</p>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Made by Julia Zirinsky. The code is private while in development.</p>
+    <p><a href="https://github.com/juliaaz1/ziri">Ziri on GitHub</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
