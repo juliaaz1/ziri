@@ -4,6 +4,7 @@
 
 <p align="center">
   <b>A free, open-source alternative to Kajabi and Stan Store.</b><br>
+  <b>Your audience. Your data. No algorithm. No subscription cost.</b><br>
   Your own website and phone app to sell to fans and build a community.<br>
   No monthly fee. No cut of your sales. No platform that can change the rules on you.
 </p>
