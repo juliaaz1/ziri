@@ -90,21 +90,61 @@ Creators pay every month to rent a storefront on someone else's platform, and th
 
 ## How it works
 
+### Setup: about 15 minutes, no coding
+
 ```mermaid
 flowchart LR
-    L["Launch button"] --> A["Your AWS account<br/>site, database, storage"]
-    A --> S["Setup screen<br/>name, logo, style, Stripe"]
-    S --> F["Your fans<br/>web and phone app"]
-    F -- "payments" --> P["Your Stripe account"]
+    A["Step 1<br/>Create free accounts<br/>AWS and Stripe"] --> B["Step 2<br/>Press Launch<br/>on the Ziri site"]
+    B --> C["Step 3<br/>Approve on AWS's page<br/>AWS builds your site<br/>in about 10 minutes"]
+    C --> D["Step 4<br/>Open your setup link<br/>name, logo, photos, colours,<br/>socials, Stripe, spending limit"]
+    D --> E["Step 5<br/>Share your link<br/>and start selling"]
     classDef glow fill:#0f1a3a,stroke:#c6f36b,color:#f3f7e0,stroke-width:2px
-    class L,A,S,F,P glow
+    class A,B,C,D,E glow
 ```
 
-1. **Launch.** One button opens AWS's own page and builds your site in your own AWS account.
-2. **Set it up.** Add your name, logo, photos, style and social links, connect Stripe, and set a monthly spending limit.
-3. **Share it.** Post your link, publish your phone app, and start selling.
+| Step | What you do | Time |
+|---|---|---|
+| 1. Accounts | Sign up for AWS and Stripe, if you don't have them | 5 to 10 min |
+| 2. Launch | Press the Launch button on the Ziri site | 1 click |
+| 3. Approve | AWS shows what it will build in your account; press Create | 1 click, then about 10 min of waiting |
+| 4. Set up | Open your private setup link: add your name, logo, photos, colours and social links, paste your Stripe key, set a monthly spending limit | 5 min |
+| 5. Share | Put your new link in your bio | Done |
 
-Small creators pay a few dollars a month in AWS costs. Nobody in between ever sees your fans, money or content, and nobody can switch your app off.
+The Launch button and setup screen are being built for release 1. No servers to manage, nothing to install, no code. Updates arrive as one tap on your setup screen. Optional extras, like your own domain and your iPhone and Android apps, come with step-by-step guides.
+
+### What runs in your own AWS account
+
+```mermaid
+flowchart TB
+    Fans["Your fans<br/>web and phone app"] --> CDN
+
+    subgraph AWS["Your AWS account"]
+        CDN["CloudFront<br/>fast, secure delivery worldwide"]
+        API["Lambda<br/>the Ziri app, runs only when used"]
+        DB["DynamoDB<br/>fans, posts, events, orders"]
+        Files["S3<br/>photos, videos, downloads"]
+        Check["Upload checker<br/>screens photos and videos"]
+        Mail["SES<br/>sign-in codes and fan email"]
+        Cap["Budgets<br/>your monthly spending limit"]
+        CDN --> API
+        CDN --> Files
+        API --> DB
+        API --> Mail
+        Files --> Check
+    end
+
+    API -- "checkout" --> Stripe["Your Stripe account<br/>payments go straight to you"]
+
+    classDef glow fill:#0f1a3a,stroke:#c6f36b,color:#f3f7e0,stroke-width:2px
+    classDef outside fill:#0f1a3a,stroke:#8fd6e8,color:#f3f7e0,stroke-width:2px
+    class CDN,API,DB,Files,Check,Mail,Cap glow
+    class Fans,Stripe outside
+    style AWS fill:#16224a,stroke:#f3e37a,color:#f3e37a
+```
+
+Every part is a pay-as-you-go AWS service that sits idle at almost no cost when nobody is visiting and grows automatically when you go viral. There is no server running around the clock. Small creators pay a few dollars a month, and the spending limit you set keeps the bill from surprising you.
+
+Nobody in between ever sees your fans, money or content, and nobody can switch your app off.
 
 **Ages.** Every site asks for birth month and year. Fans under 13 can't sign up until real parent approval exists. Teens can buy, and a parent can require approval. Fans under 18 always need parent approval to book a call. No marketing email goes to fans under 13.
 
