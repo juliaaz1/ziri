@@ -41,9 +41,9 @@
 
   <mask id="crescent">
     <rect width="1200" height="380" fill="#fff"/>
-    <circle cx="1050" cy="80" r="38" fill="#000"/>
+    <circle cx="1110" cy="70" r="34" fill="#000"/>
   </mask>
-  <circle cx="1030" cy="92" r="40" fill="#f3e9c4" mask="url(#crescent)"/>
+  <circle cx="1092" cy="82" r="36" fill="#f3e9c4" mask="url(#crescent)"/>
 
   <!-- the swarm, blinking alike -->
   <g>
@@ -55,17 +55,49 @@
   </g>
 
   <!-- Ziri's path out of the swarm -->
-  <path d="M760 300 C 840 230, 860 180, 930 175 S 1010 205, 960 240" fill="none" stroke="#e9ff8a" stroke-width="2" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.7"/>
+  <path d="M760 300 C 800 260, 840 280, 880 262" fill="none" stroke="#e9ff8a" stroke-width="2.4" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.7"/>
 
   <!-- Ziri -->
-  <g transform="translate(960 240)">
-    <circle r="78" fill="url(#glow)"/>
-    <ellipse cx="-9" cy="-10" rx="13" ry="7" fill="#e9eefc" opacity="0.55" transform="rotate(-35 -9 -10)"/>
-    <ellipse cx="7" cy="-12" rx="13" ry="7" fill="#e9eefc" opacity="0.55" transform="rotate(30 7 -12)"/>
-    <ellipse cx="0" cy="0" rx="7" ry="11" fill="#3a3550"/>
-    <ellipse cx="0" cy="8" rx="6" ry="6.5" fill="#f6ff9e"/>
-    <circle cx="0" cy="-12" r="5" fill="#3a3550"/>
-    <path d="M-2 -16 q -5 -8 -10 -9 M2 -16 q 5 -8 10 -9" stroke="#3a3550" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+  <g transform="translate(950 196) rotate(-6) scale(1.6)">
+    <circle cx="0" cy="40" r="72" fill="url(#glow)"/>
+    <!-- wings -->
+    <ellipse cx="-30" cy="4" rx="24" ry="15" fill="#dfe8ff" opacity="0.75" transform="rotate(-28 -30 4)"/>
+    <ellipse cx="30" cy="4" rx="24" ry="15" fill="#dfe8ff" opacity="0.75" transform="rotate(28 30 4)"/>
+    <ellipse cx="-27" cy="1" rx="12" ry="6" fill="#ffffff" opacity="0.6" transform="rotate(-28 -27 1)"/>
+    <ellipse cx="27" cy="1" rx="12" ry="6" fill="#ffffff" opacity="0.6" transform="rotate(28 27 1)"/>
+    <!-- glowing tail -->
+    <ellipse cx="0" cy="40" rx="25" ry="26" fill="#f8ff9c"/>
+    <ellipse cx="0" cy="44" rx="18" ry="18" fill="#fdffd6"/>
+    <path d="M-23 31 q 23 9 46 0" stroke="#e5ef6a" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+    <!-- arms -->
+    <path d="M-20 14 q -12 4 -14 -6" stroke="#6553a6" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <path d="M20 16 q 10 6 14 2" stroke="#6553a6" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <!-- antennae with heart tips -->
+    <path d="M-10 -40 q -6 -18 -20 -24" stroke="#6553a6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M10 -40 q 6 -18 20 -24" stroke="#6553a6" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M-30 -60 c -3 -6 -11 -3 -8 3 c 1.5 3 6 6 8 7 c 2 -1 6.5 -4 8 -7 c 3 -6 -5 -9 -8 -3 z" fill="#ffb3cf"/>
+    <path d="M30 -60 c -3 -6 -11 -3 -8 3 c 1.5 3 6 6 8 7 c 2 -1 6.5 -4 8 -7 c 3 -6 -5 -9 -8 -3 z" fill="#ffb3cf"/>
+    <!-- head -->
+    <circle cx="0" cy="-12" r="32" fill="#6553a6" stroke="#a495e6" stroke-width="1.5"/>
+    <ellipse cx="-12" cy="-30" rx="10" ry="5" fill="#ffffff" opacity="0.25" transform="rotate(-25 -12 -30)"/>
+    <!-- eyes -->
+    <ellipse cx="-12" cy="-10" rx="9.5" ry="11.5" fill="#1b1436"/>
+    <ellipse cx="12" cy="-10" rx="9.5" ry="11.5" fill="#1b1436"/>
+    <circle cx="-9" cy="-14.5" r="3.6" fill="#ffffff"/>
+    <circle cx="15" cy="-14.5" r="3.6" fill="#ffffff"/>
+    <circle cx="-14.5" cy="-5" r="1.7" fill="#ffffff"/>
+    <circle cx="9.5" cy="-5" r="1.7" fill="#ffffff"/>
+    <!-- blush and smile -->
+    <ellipse cx="-22" cy="2" rx="6" ry="3.6" fill="#ff8fb1" opacity="0.8"/>
+    <ellipse cx="22" cy="2" rx="6" ry="3.6" fill="#ff8fb1" opacity="0.8"/>
+    <path d="M-5 3 q 2.5 3.5 5 0 q 2.5 3.5 5 0" stroke="#ffc6dc" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#f6ff9e">
+    <path d="M870 120 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 z" opacity="0.9"/>
+    <path d="M1060 210 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 z" opacity="0.8"/>
+    <path d="M1040 320 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5 -7 l-7 -2.5 l7 -2.5 z" opacity="0.7"/>
   </g>
 
   <text x="88" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="132" font-weight="300" letter-spacing="6" fill="#fbf7e6">Ziri</text>
