@@ -150,6 +150,14 @@ Nobody in between ever sees your fans, money or content, and nobody can switch y
 
 **Ages.** Every site asks for birth month and year. Fans under 13 can't sign up until real parent approval exists. Teens can buy, and a parent can require approval. Fans under 18 always need parent approval to book a call. No marketing email goes to fans under 13.
 
+## Meet Ziri
+
+Ziri is a little firefly who glows her own way. Every time she starts to shine, someone puts her in a jar: a platform that owns her light, takes a cut of every glow and decides who gets to see it. One day Ziri breaks out and finds her own sky, where her light is hers and her friends can find her anytime.
+
+Ziri, the platform, is that sky for creators: free, open source, and yours to keep.
+
+**Help keep Ziri glowing.** Ziri is free and always will be. If it helps you, you can give a small donation (coming soon), or simply repost the Ziri video. Either one helps more creators find their own sky.
+
 ---
 
 <p align="center">
