@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/ziri-banner-3.svg" alt="Ziri: your own creator platform. Free, open source, and yours to keep." width="100%">
+  <img src="docs/assets/ziri-banner.jpg" alt="Ziri the firefly. Your audience. Your data. No algorithm. The open-source, free creator platform." width="100%">
 </p>
 
 <p align="center">
@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <img alt="Status: in development" src="https://img.shields.io/badge/status-in%20development-d8f560?style=flat-square&labelColor=1b2257">
-  <img alt="License: AGPL-3.0 planned" src="https://img.shields.io/badge/license-AGPL--3.0%20planned-f3e9c4?style=flat-square&labelColor=1b2257">
-  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-9aa6d8?style=flat-square&labelColor=1b2257">
-  <img alt="Runs on AWS" src="https://img.shields.io/badge/runs%20on-your%20own%20AWS-9aa6d8?style=flat-square&labelColor=1b2257">
+  <img alt="Status: in development" src="https://img.shields.io/badge/status-in%20development-c6f36b?style=flat-square&labelColor=0f1a3a">
+  <img alt="License: AGPL-3.0 planned" src="https://img.shields.io/badge/license-AGPL--3.0%20planned-f3e37a?style=flat-square&labelColor=0f1a3a">
+  <img alt=".NET 10" src="https://img.shields.io/badge/.NET-10-8fd6e8?style=flat-square&labelColor=0f1a3a">
+  <img alt="Runs on AWS" src="https://img.shields.io/badge/runs%20on-your%20own%20AWS-8fd6e8?style=flat-square&labelColor=0f1a3a">
 </p>
 
 <p align="center">
@@ -96,6 +96,8 @@ flowchart LR
     A --> S["Setup screen<br/>name, logo, style, Stripe"]
     S --> F["Your fans<br/>web and phone app"]
     F -- "payments" --> P["Your Stripe account"]
+    classDef glow fill:#0f1a3a,stroke:#c6f36b,color:#f3f7e0,stroke-width:2px
+    class L,A,S,F,P glow
 ```
 
 1. **Launch.** One button opens AWS's own page and builds your site in your own AWS account.
