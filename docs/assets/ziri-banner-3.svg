@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Ziri: your own creator platform">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1333"/>
+      <stop offset="0.65" stop-color="#1b2257"/>
+      <stop offset="1" stop-color="#2c2a63"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f6ff9e" stop-opacity="0.95"/>
+      <stop offset="0.25" stop-color="#d8f560" stop-opacity="0.55"/>
+      <stop offset="0.6" stop-color="#b6e04a" stop-opacity="0.15"/>
+      <stop offset="1" stop-color="#b6e04a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fdf6dc"/>
+      <stop offset="0.8" stop-color="#efe3b8"/>
+      <stop offset="1" stop-color="#efe3b8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="dim" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#9aa6d8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#9aa6d8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#sky)"/>
+
+  <g fill="#ffffff">
+    <circle cx="80" cy="60" r="1.4" opacity="0.7"/>
+    <circle cx="190" cy="140" r="1" opacity="0.5"/>
+    <circle cx="300" cy="40" r="1.6" opacity="0.8"/>
+    <circle cx="420" cy="110" r="1" opacity="0.5"/>
+    <circle cx="560" cy="30" r="1.2" opacity="0.6"/>
+    <circle cx="640" cy="170" r="0.9" opacity="0.4"/>
+    <circle cx="760" cy="55" r="1.3" opacity="0.7"/>
+    <circle cx="880" cy="125" r="1" opacity="0.5"/>
+    <circle cx="1120" cy="200" r="1.2" opacity="0.6"/>
+    <circle cx="1160" cy="70" r="1" opacity="0.5"/>
+    <circle cx="40" cy="250" r="1" opacity="0.4"/>
+    <circle cx="520" cy="300" r="0.9" opacity="0.35"/>
+  </g>
+
+  <mask id="crescent">
+    <rect width="1200" height="380" fill="#fff"/>
+    <circle cx="1138" cy="62" r="32" fill="#000"/>
+  </mask>
+  <circle cx="1122" cy="72" r="34" fill="#f3e9c4" mask="url(#crescent)"/>
+
+  <!-- the swarm, blinking alike -->
+  <g>
+    <circle cx="720" cy="250" r="14" fill="url(#dim)" opacity="0.5"/>
+    <circle cx="770" cy="290" r="12" fill="url(#dim)" opacity="0.45"/>
+    <circle cx="690" cy="310" r="11" fill="url(#dim)" opacity="0.4"/>
+    <circle cx="820" cy="265" r="12" fill="url(#dim)" opacity="0.45"/>
+    <circle cx="745" cy="335" r="10" fill="url(#dim)" opacity="0.35"/>
+  </g>
+
+  <!-- Ziri's path out of the swarm -->
+  <path d="M760 300 C 800 260, 840 280, 885 255" fill="none" stroke="#e9ff8a" stroke-width="2.4" stroke-dasharray="2 10" stroke-linecap="round" opacity="0.7"/>
+
+  <!-- Ziri -->
+  <g transform="translate(965 200) scale(1.9)" stroke="#5a341a" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="0" cy="34" r="62" fill="url(#glow)" stroke="none"/>
+    <!-- glow rays -->
+    <g stroke="#f7e45a" stroke-width="2.4">
+      <path d="M-30 58 l-8 6"/><path d="M-18 66 l-4 9"/><path d="M0 70 l0 10"/><path d="M18 66 l4 9"/><path d="M30 58 l8 6"/>
+    </g>
+    <!-- back wings -->
+    <ellipse cx="-34" cy="26" rx="17" ry="11" fill="#8fe3f0" opacity="0.9" transform="rotate(35 -34 26)"/>
+    <ellipse cx="34" cy="26" rx="17" ry="11" fill="#8fe3f0" opacity="0.9" transform="rotate(-35 34 26)"/>
+    <!-- wing covers raised -->
+    <path d="M-12 2 C -30 -2, -52 -14, -54 -26 C -50 -34, -36 -30, -26 -22 C -18 -16, -12 -8, -12 2 Z" fill="#9a5f36"/>
+    <path d="M12 2 C 30 -2, 52 -14, 54 -26 C 50 -34, 36 -30, 26 -22 C 18 -16, 12 -8, 12 2 Z" fill="#9a5f36"/>
+    <path d="M-48 -26 C -42 -28, -34 -24, -28 -20" fill="none" stroke="#c48a5c" stroke-width="1.6"/>
+    <path d="M48 -26 C 42 -28, 34 -24, 28 -20" fill="none" stroke="#c48a5c" stroke-width="1.6"/>
+    <!-- legs -->
+    <path d="M-14 46 q -14 6 -20 16" fill="none"/>
+    <path d="M14 46 q 14 6 18 16" fill="none"/>
+    <!-- glowing striped tail -->
+    <ellipse cx="0" cy="34" rx="22" ry="25" fill="#ffe45c"/>
+    <path d="M-20 26 q 20 8 40 0" fill="none" stroke="#e9b829" stroke-width="2"/>
+    <path d="M-21 37 q 21 8 42 0" fill="none" stroke="#e9b829" stroke-width="2"/>
+    <path d="M-17 48 q 17 7 34 0" fill="none" stroke="#e9b829" stroke-width="2"/>
+    <ellipse cx="-8" cy="26" rx="5" ry="8" fill="#fff8c4" stroke="none" opacity="0.8"/>
+    <!-- arms on the belly -->
+    <path d="M-14 14 q 2 10 8 12" fill="none"/>
+    <path d="M14 14 q -2 10 -8 12" fill="none"/>
+    <!-- antennae -->
+    <path d="M-8 -40 C -12 -58, -22 -66, -30 -64" fill="none" stroke-width="3"/>
+    <path d="M8 -40 C 12 -58, 22 -66, 30 -64" fill="none" stroke-width="3"/>
+    <circle cx="-31" cy="-64" r="3.5" fill="#f5a742"/>
+    <circle cx="31" cy="-64" r="3.5" fill="#f5a742"/>
+    <!-- head -->
+    <ellipse cx="0" cy="-18" rx="25" ry="23" fill="#f5a742"/>
+    <ellipse cx="-10" cy="-34" rx="8" ry="4" fill="#ffd08a" stroke="none" transform="rotate(-20 -10 -34)"/>
+    <!-- googly eyes -->
+    <circle cx="-11" cy="-20" r="10.5" fill="#ffffff"/>
+    <circle cx="11" cy="-20" r="10.5" fill="#ffffff"/>
+    <circle cx="-9" cy="-18" r="6.5" fill="#1a1208" stroke="none"/>
+    <circle cx="9" cy="-18" r="6.5" fill="#1a1208" stroke="none"/>
+    <circle cx="-7" cy="-21" r="2.2" fill="#ffffff" stroke="none"/>
+    <circle cx="11" cy="-21" r="2.2" fill="#ffffff" stroke="none"/>
+    <!-- smile and cheeks -->
+    <path d="M-7 -4 q 7 7 14 0" fill="#d9483b" stroke-width="1.8"/>
+    <ellipse cx="-19" cy="-7" rx="4" ry="2.4" fill="#ff8a6b" stroke="none" opacity="0.7"/>
+    <ellipse cx="19" cy="-7" rx="4" ry="2.4" fill="#ff8a6b" stroke="none" opacity="0.7"/>
+  </g>
+
+  <!-- sparkles -->
+  <g fill="#f6ff9e">
+    <path d="M860 110 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3 z" opacity="0.9"/>
+    <path d="M1060 210 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2 z" opacity="0.8"/>
+    <path d="M1040 320 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5 -7 l-7 -2.5 l7 -2.5 z" opacity="0.7"/>
+  </g>
+
+  <text x="88" y="200" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="132" font-weight="300" letter-spacing="6" fill="#fbf7e6">Ziri</text>
+  <text x="94" y="256" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="30" font-weight="400" fill="#d9ddf5">Your own creator platform.</text>
+  <text x="94" y="296" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="400" fill="#a9b0d9">Free, open source, and yours to keep.</text>
+</svg>

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/ziri-banner-2.svg" alt="Ziri: your own creator platform. Free, open source, and yours to keep." width="100%">
+  <img src="docs/assets/ziri-banner-3.svg" alt="Ziri: your own creator platform. Free, open source, and yours to keep." width="100%">
 </p>
 
 <p align="center">
