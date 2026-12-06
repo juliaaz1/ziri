@@ -99,6 +99,7 @@ flowchart LR
     C --> D["Step 4<br/>Open your setup link<br/>name, logo, photos, colours,<br/>socials, Stripe, spending limit"]
     D --> E["Step 5<br/>Share your link<br/>and start selling"]
     classDef glow fill:#0f1a3a,stroke:#c6f36b,color:#f3f7e0,stroke-width:2px
+    linkStyle default stroke:#f3e37a,stroke-width:2px
     class A,B,C,D,E glow
 ```
 
@@ -136,6 +137,7 @@ flowchart TB
     API -- "checkout" --> Stripe["Your Stripe account<br/>payments go straight to you"]
 
     classDef glow fill:#0f1a3a,stroke:#c6f36b,color:#f3f7e0,stroke-width:2px
+    linkStyle default stroke:#f3e37a,stroke-width:2px
     classDef outside fill:#0f1a3a,stroke:#8fd6e8,color:#f3f7e0,stroke-width:2px
     class CDN,API,DB,Files,Check,Mail,Cap glow
     class Fans,Stripe outside
