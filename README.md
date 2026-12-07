@@ -79,6 +79,7 @@ Creators pay every month to rent a storefront on someone else's platform, and th
 - [x] Automatic checks on uploaded photos and video before they go live
 - [x] Protected video playback
 - [x] Events: concerts, live streams, meet and greets and drops, with "I'm going", who's going, change and cancel notices, all in each fan's own time zone
+- [x] Fan profile photos, checked before anyone else sees them
 - [x] A command-line tool for the creator to post and run events
 
 **Release 1**
@@ -86,20 +87,26 @@ Creators pay every month to rent a storefront on someone else's platform, and th
 - [ ] Launch button and a friendly setup screen: name, logo, photos, colours, social links
 - [ ] "Try it on your computer" mode before launching
 - [ ] Creator dashboard on the web and phone
+- [ ] Screens that update on their own, and phone alerts each fan chooses
+- [ ] Fan search, with a setting to stay out of it
+- [ ] Topic boards where fans meet, and fan pages they can make their own
 - [ ] One-link page for your bio
 - [ ] Stripe checkout: digital downloads, discount codes, checkout add-ons and upsells
-- [ ] Monthly memberships for members-only posts, events and community
+- [ ] Star reviews from buyers, and a page where fans see and download what they bought
+- [ ] Monthly memberships, with tiers you choose, for members-only posts, events and community
 - [ ] Fan email list, with a free download for joining
-- [ ] Community safety: reports, review queue, suspensions, data export and deletion
+- [ ] Automatic email series, emails to some fans only, scheduled sends, and importing your list from Mailchimp, Klaviyo, Kajabi or Stan Store
+- [ ] Community safety: reporting on every post, comment and profile, a review queue, suspensions, data export and deletion
 - [ ] Native iPhone and Android apps, with step-by-step guides
 - [ ] Landing page with running costs explained, guides and videos
 
 **Release 2**
 
-- [ ] Video courses with lessons that unlock over time, quizzes, certificates and payment plans
+- [ ] Video courses sold one at a time, as a package or as a series, with lessons that unlock over time, quizzes, certificates and payment plans
 - [ ] Paid one-on-one calls with Google Calendar sync
 - [ ] Merch, shipped yourself or printed on demand through your own Printful
-- [ ] Private analytics: totals only, no tracking cookies, no per-fan trail
+- [ ] Private analytics: totals only, no tracking cookies, no per-fan trail, plus the sales each newsletter brings in
+- [ ] Optional text messages to fans, paid per message
 
 ## How it works
 
