@@ -54,7 +54,7 @@ When Ziri launches, you'll be able to move from the platform you use now in one 
 
 ## Features
 
-Everything here is planned for the first release in 2027.
+Everything here comes with the launch in 2027.
 
 - **Your own website and phone apps.** A website plus iPhone and Android apps, listed under your name.
 - **Courses.** Sell them one at a time, as a package or series, or inside a membership. Lessons can open up over time, with quizzes, certificates and payment plans.
@@ -62,13 +62,15 @@ Everything here is planned for the first release in 2027.
 - **Sales through your own Stripe.** Downloads, discount codes, add-ons and upsells. The money goes straight to your Stripe account.
 - **Your email list.** Automatic emails, sends to chosen groups of fans, scheduled sends, and imports from the tool you use now.
 - **A fan community.** Posts, comments, likes and friends. Topic boards, fan search, and fan pages each fan makes their own.
+- **Paid calls.** Fans book and pay for one-on-one calls. Bookings sync with your Google Calendar.
+- **Merch.** Ship it yourself, or have it printed on demand through your own Printful account.
 - **Events.** Concerts, live streams, meet and greets and drops. Fans tap "I'm going" and see who else is.
+- **Private messages.** Friends message each other, encrypted end to end.
 - **Live updates.** Screens update on their own. Each fan picks which phone notifications they get.
 - **One link for your bio.** A single page that leads fans to everything you offer.
 - **Safety tools.** Every photo and video is checked automatically. Fans can report anything, and you work through a review queue. Fans under 13 and fans 13 to 17 have their own rules.
-- **Your data stays yours.** Everything lives in your own AWS account. Analytics show totals only and use no tracking cookies.
+- **Your data stays yours.** Everything lives in your own AWS account. Analytics show totals and the sales each newsletter brings in, with no tracking cookies.
 
-Coming after launch: paid one-on-one calls and merch.
 
 **Status:** in development. Nothing is live yet. Launch is planned for 2027.
 
