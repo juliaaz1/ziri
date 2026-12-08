@@ -29,50 +29,13 @@
 </p>
 
 <p align="center">
-  <a href="#move-to-ziri-in-one-step-for-free">Move to Ziri</a> ·
-  <a href="#features">Features</a> ·
   <a href="#why-ziri">Why Ziri</a> ·
-  <a href="#how-it-works">How it works</a>
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#move-to-ziri-in-one-step-for-free">Move to Ziri</a> ·
+  <a href="#features">Features</a>
 </p>
 
 ---
-
-## Move to Ziri in one step, for free
-
-*Planned for launch in 2027.*
-
-When Ziri launches, you'll be able to move from the platform you use now in one step. It costs nothing, and your fans come with you.
-
-| What moves | How |
-|---|---|
-| Your fans | Their accounts and email addresses, with each fan's email choices kept |
-| What they bought | Fans keep the downloads, courses and memberships they already paid for |
-| Their subscriptions | Where cards can move, paying fans keep paying with nothing to do. Everyone else restarts with one tap, timed so nobody pays twice |
-| Your content | Your posts, downloads and courses, lessons included |
-
-**Supported first:** Substack, Patreon, Stan Store, Gumroad, Kajabi, Teachable, Thinkific, Podia and Mailchimp. Any other platform works through a CSV file.
-
-## Features
-
-Everything here comes with the launch in 2027.
-
-- **Your own website and phone apps.** A website plus iPhone and Android apps, listed under your name.
-- **Courses.** Sell them one at a time, as a package or series, or inside a membership. Lessons can open up over time, with quizzes, certificates and payment plans.
-- **Memberships.** Monthly or yearly, with tiers you choose. Members get the posts, events and boards you mark for them.
-- **Sales through your own Stripe.** Downloads, discount codes, add-ons and upsells. The money goes straight to your Stripe account.
-- **Your email list.** Automatic emails, sends to chosen groups of fans, scheduled sends, and imports from the tool you use now.
-- **A fan community.** Posts, comments, likes and friends. Topic boards, fan search, and fan pages each fan makes their own.
-- **Paid calls.** Fans book and pay for one-on-one calls. Bookings sync with your Google Calendar.
-- **Merch.** Ship it yourself, or have it printed on demand through your own Printful account.
-- **Events.** Concerts, live streams, meet and greets and drops. Fans tap "I'm going" and see who else is.
-- **Private messages.** Friends message each other, encrypted end to end.
-- **Live updates.** Screens update on their own. Each fan picks which phone notifications they get.
-- **One link for your bio.** A single page that leads fans to everything you offer.
-- **Safety tools.** Every photo and video is checked automatically. Fans can report anything, and you work through a review queue. Fans under 13 and fans 13 to 17 have their own rules.
-- **Your data stays yours.** Everything lives in your own AWS account. Analytics show totals and the sales each newsletter brings in, with no tracking cookies.
-
-
-**Status:** in development. Nothing is live yet. Launch is planned for 2027.
 
 ## The problem
 
@@ -155,6 +118,43 @@ Your fans, money and content stay in your own accounts, and nobody else can swit
 
 **Ages.** Every site asks fans for their birth month and year. Fans under 13 can't sign up until parent approval is built. Teens can buy, and a parent can require approval first. Fans under 18 always need a parent's approval to book a call. Fans under 13 never get marketing email.
 
+## Move to Ziri in one step, for free
+
+*Planned for launch in 2027.*
+
+When Ziri launches, you'll be able to move from the platform you use now in one step. It costs nothing, and your fans come with you.
+
+| What moves | How |
+|---|---|
+| Your fans | Their accounts and email addresses, with each fan's email choices kept |
+| What they bought | Fans keep the downloads, courses and memberships they already paid for |
+| Their subscriptions | Where cards can move, paying fans keep paying with nothing to do. Everyone else restarts with one tap, timed so nobody pays twice |
+| Your content | Your posts, downloads and courses, lessons included |
+
+**Supported first:** Substack, Patreon, Stan Store, Gumroad, Kajabi, Teachable, Thinkific, Podia and Mailchimp. Any other platform works through a CSV file.
+
+## Features
+
+Everything here comes with the launch in 2027.
+
+- **Your own website and phone apps.** A website plus iPhone and Android apps, listed under your name.
+- **Courses.** Sell them one at a time, as a package or series, or inside a membership. Lessons can open up over time, with quizzes, certificates and payment plans.
+- **Memberships.** Monthly or yearly, with tiers you choose. Members get the posts, events and boards you mark for them.
+- **Sales through your own Stripe.** Downloads, discount codes, add-ons and upsells. The money goes straight to your Stripe account.
+- **Your email list.** Automatic emails, sends to chosen groups of fans, scheduled sends, and imports from the tool you use now.
+- **A fan community.** Posts, comments, likes and friends. Topic boards, fan search, and fan pages each fan makes their own.
+- **Private sessions.** Paid one-on-one video or voice sessions inside your app, so you never share your phone number or email. Fans book and pay, and bookings sync with your Google Calendar. Fits coaching, lessons, therapy and more.
+- **Merch.** Ship it yourself, or have it printed on demand through your own Printful account.
+- **Events.** Concerts, live streams, meet and greets and drops. Fans tap "I'm going" and see who else is.
+- **Private messages.** Friends message each other, encrypted end to end.
+- **Live updates.** Screens update on their own. Each fan picks which phone notifications they get.
+- **One link for your bio.** A single page that leads fans to everything you offer.
+- **Safety tools.** Every photo and video is checked automatically. Fans can report anything, and you work through a review queue. Fans under 13 and fans 13 to 17 have their own rules.
+- **Your data stays yours.** Everything lives in your own AWS account. Analytics show totals and the sales each newsletter brings in, with no tracking cookies.
+
+
+**Status:** in development. Nothing is live yet. Launch is planned for 2027.
+
 ## Meet Ziri
 
 Ziri is a little firefly. Every time she starts to shine, someone puts her in a jar. The jar is a platform that owns her light, takes a cut of every glow and decides who sees it. One day she breaks out and finds her own sky, where her light is hers and her friends can always find her.
@@ -168,3 +168,4 @@ Ziri the platform gives creators that sky. It's free and open source, and it sta
 <p align="center">
   <sub><a href="https://getziri.com">getziri.com</a> · The code is private while in development.</sub>
 </p>
+
