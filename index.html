@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ziri: your own creator platform, launching 2027</title>
-<meta name="description" content="Ziri is a free, open-source alternative to Kajabi and Stan Store, launching in 2027. Your audience. Your data. No algorithm. No subscription cost.">
+<meta name="description" content="Ziri is a free, open-source alternative to Kajabi, Stan Store and Patreon, launching in 2027. Move your fans over in one step. No monthly fee and no cut of your sales.">
 <meta property="og:title" content="Ziri: your own creator platform, launching 2027">
-<meta property="og:description" content="A free, open-source alternative to Kajabi and Stan Store. Your audience. Your data. No algorithm.">
+<meta property="og:description" content="A free, open-source alternative to Kajabi, Stan Store and Patreon. Move your fans over in one step, for free.">
 <meta property="og:image" content="https://getziri.com/docs/assets/ziri-banner.jpg">
 <meta property="og:url" content="https://getziri.com/">
 <meta name="twitter:card" content="summary_large_image">
@@ -137,15 +137,13 @@ th { color: var(--sky); font-weight: 700; }
 td:first-child { color: var(--muted); }
 td.ziri { color: var(--lime); font-weight: 500; }
 .table-scroll { overflow-x: auto; }
-.features { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
-.features ul { list-style: none; padding: 0; margin: 0; }
-.features li { padding: 7px 0 7px 26px; position: relative; font-size: 15.5px; }
-.features li::before { content: ""; position: absolute; left: 4px; top: 15px; width: 9px; height: 9px; border-radius: 50%; border: 2px solid var(--muted); }
-.features .built li::before { background: var(--lime); border-color: var(--lime); box-shadow: 0 0 10px var(--lime); }
-.pill { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 99px; margin-bottom: 10px; }
-.pill.built { background: rgba(198,243,107,.15); color: var(--lime); }
-.pill.r1 { background: rgba(143,214,232,.15); color: var(--sky); }
-.pill.r2 { background: rgba(243,227,122,.15); color: var(--glow); }
+.pill { display: inline-block; font-size: 13px; font-weight: 700; padding: 3px 10px; border-radius: 99px; margin-bottom: 10px; background: rgba(143,214,232,.15); color: var(--sky); }
+.move { background: linear-gradient(180deg, rgba(198,243,107,.08), rgba(19,33,74,.6)); border: 1px solid var(--lime); border-radius: 20px; padding: 28px; box-shadow: 0 0 40px rgba(198,243,107,.12); }
+.move .lede { font-size: 19px; color: #fff; }
+.chips { list-style: none; padding: 0; margin: 12px 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.chips li { border: 1px solid var(--line); background: var(--night); border-radius: 99px; padding: 6px 14px; font-size: 15px; }
+.highlights { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+@media (max-width: 600px) { .move { padding: 20px 16px; } .move .lede { font-size: 17px; } }
 ol.steps { list-style: none; counter-reset: s; padding: 0; margin: 18px 0 0; display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); }
 ol.steps li { counter-increment: s; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
 ol.steps li::before { content: counter(s); display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--lime); color: var(--night); font-weight: 800; margin-bottom: 10px; box-shadow: 0 0 14px rgba(198,243,107,.6); }
@@ -172,9 +170,9 @@ footer a { color: var(--muted); }
 <nav class="top" aria-label="Sections">
   <div class="wrap">
     <a class="brand" href="#top">Ziri</a>
-    <a class="link" href="#problem">The problem</a>
-    <a class="link" href="#why">Why Ziri</a>
+    <a class="link" href="#move">Move to Ziri</a>
     <a class="link" href="#features">Features</a>
+    <a class="link" href="#why">Why Ziri</a>
     <a class="link" href="#how">How it works</a>
     <a class="link" href="#meet">Meet Ziri</a>
     <a class="cta" href="#join">Get launch news</a>
@@ -199,12 +197,12 @@ footer a { color: var(--muted); }
     <div class="wrap">
       <div>
         <span class="launch"><span class="dot"></span>Launching 2027</span>
-        <h1>Your own creator platform. <span class="glow">Free, forever.</span></h1>
-        <p class="lede">A free, open-source alternative to Kajabi and Stan Store. Your website and phone app to sell to fans and build a community.</p>
-        <p class="promise">Your audience. Your data. No algorithm. No subscription cost. No cut of your sales.</p>
+        <h1>Your own creator platform, <span class="glow">free forever</span></h1>
+        <p class="lede">A free, open-source alternative to Kajabi, Stan Store and Patreon. You get your own website and phone apps to sell to fans and run your community.</p>
+        <p class="promise">There's no monthly fee and no cut of your sales. Already on Patreon, Substack or Kajabi? <a href="#move">Bring your fans with you in one step.</a></p>
 
         <form class="signup" id="join" data-signup novalidate>
-          <h2>Be first to know when Ziri launches</h2>
+          <h2>Get an email when Ziri launches</h2>
           <p class="small">One email to confirm, then only launch news. Leave anytime.</p>
           <div class="fields">
             <div><label for="fn1">First name (optional)</label><input id="fn1" name="firstName" autocomplete="given-name" maxlength="50" placeholder="Sam"></div>
@@ -234,30 +232,57 @@ footer a { color: var(--muted); }
   </header>
 
   <div class="wrap">
+    <section class="block" id="move">
+      <div class="move">
+        <span class="pill">Planned for launch in 2027</span>
+        <h2 class="title">Move to Ziri in one step, for free</h2>
+        <p class="lede">When Ziri launches, you'll be able to move from the platform you use now in one step. It costs nothing, and your fans come with you.</p>
+        <div class="grid">
+          <div class="card"><b>Your fans</b><span>Their accounts and email addresses, with each fan's email choices kept</span></div>
+          <div class="card"><b>What they bought</b><span>Fans keep the downloads, courses and memberships they already paid for</span></div>
+          <div class="card"><b>Their subscriptions</b><span>Where cards can move, paying fans keep paying with nothing to do. Everyone else restarts with one tap, timed so nobody pays twice</span></div>
+          <div class="card"><b>Your content</b><span>Your posts, downloads and courses, lessons included</span></div>
+        </div>
+        <h3>Supported first</h3>
+        <ul class="chips">
+          <li>Substack</li><li>Patreon</li><li>Stan Store</li><li>Gumroad</li><li>Kajabi</li><li>Teachable</li><li>Thinkific</li><li>Podia</li><li>Mailchimp</li><li>Any other platform, from a CSV file</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="features">
+      <h2 class="title">Features</h2>
+      <p>Everything here is planned for the first release in 2027. Nothing is live yet.</p>
+      <div class="grid highlights">
+        <div class="card"><b>Your own website and phone apps</b><span>A website plus iPhone and Android apps, listed under your name</span></div>
+        <div class="card"><b>Courses</b><span>Sell them one at a time, as a package or series, or inside a membership. Lessons can open up over time, with quizzes, certificates and payment plans</span></div>
+        <div class="card"><b>Memberships</b><span>Monthly or yearly, with tiers you choose. Members get the posts, events and boards you mark for them</span></div>
+        <div class="card"><b>Sales through your own Stripe</b><span>Downloads, discount codes, add-ons and upsells. The money goes straight to your Stripe account</span></div>
+        <div class="card"><b>Your email list</b><span>Automatic emails, sends to chosen groups of fans, scheduled sends, and imports from the tool you use now</span></div>
+        <div class="card"><b>A fan community</b><span>Posts, comments, likes and friends. Topic boards, fan search, and fan pages each fan makes their own</span></div>
+        <div class="card"><b>Events</b><span>Concerts, live streams, meet and greets and drops. Fans tap "I'm going" and see who else is</span></div>
+        <div class="card"><b>Live updates</b><span>Screens update on their own. Each fan picks which phone notifications they get</span></div>
+        <div class="card"><b>One link for your bio</b><span>A single page that leads fans to everything you offer</span></div>
+        <div class="card"><b>Safety tools</b><span>Every photo and video is checked automatically. Fans can report anything, and you work through a review queue. Fans under 13 and fans 13 to 17 have their own rules</span></div>
+        <div class="card"><b>Your data stays yours</b><span>Everything lives in your own AWS account. Analytics show totals only and use no tracking cookies</span></div>
+      </div>
+      <p class="note">Coming after launch: paid one-on-one calls and merch.</p>
+    </section>
+
     <section class="block" id="problem">
       <h2 class="title">The problem</h2>
-      <p>Once you get popular as a creator, your world ends up scattered. Short videos live on one app, long videos on another, courses on a course site, merch in a separate shop, paid content behind yet another subscription, and your community somewhere else again. Each platform owns a slice of your audience, takes its own fee and decides who sees your work.</p>
-      <p>Your fans have to chase you across all of them, and you never really get to know them in one place.</p>
-      <h3>Ziri brings everything together in one place that's yours</h3>
-      <div class="grid">
-        <div class="card"><b>Courses</b><span>Self-paced video lessons fans buy once and keep</span></div>
-        <div class="card"><b>Merch</b><span>Shipped by you, or printed on demand</span></div>
-        <div class="card"><b>Long and short videos</b><span>Posted once, in your own app</span></div>
-        <div class="card"><b>Paid content</b><span>Downloads, members-only posts and monthly memberships</span></div>
-        <div class="card"><b>Calls and events</b><span>One-on-one paid calls, concerts, live streams and meet and greets</span></div>
-        <div class="card"><b>Your community</b><span>Fans comment, like, post, make friends and show up for your events</span></div>
-        <div class="card"><b>Your email list</b><span>Reach fans directly, with no algorithm in between</span></div>
-      </div>
+      <p>As creators grow, their work ends up spread across many apps. Videos are on one, courses on another, and merch, paid posts and the community each live somewhere else. Every app takes its own fee and controls who sees your work.</p>
+      <p>Your fans have to follow you from app to app, and you never get to know them in one place. Ziri puts all of it in one place that you own.</p>
     </section>
 
     <section class="block" id="why">
       <h2 class="title">Why Ziri</h2>
-      <p>Creators pay every month to rent a storefront on someone else's platform, and that platform owns the relationship with their fans. Ziri flips that: every creator runs their own copy.</p>
+      <p>On most platforms you pay every month, and the platform owns your relationship with your fans. With Ziri you run your own copy, in your own AWS account.</p>
       <div class="table-scroll">
         <table>
           <thead><tr><th><span class="sr">Question</span></th><th>Typical creator platform</th><th>Ziri</th></tr></thead>
           <tbody>
-            <tr><td>Monthly fee</td><td>Yes, often rising with your success</td><td class="ziri">None. You pay only AWS running costs, with a cap you set</td></tr>
+            <tr><td>Monthly fee</td><td>Yes, and it often rises as you grow</td><td class="ziri">None. You pay only AWS running costs, with a cap you set</td></tr>
             <tr><td>Cut of your sales</td><td>Some platforms take one</td><td class="ziri">None. Payments go straight to your own Stripe</td></tr>
             <tr><td>Who owns your fans and content</td><td>The platform</td><td class="ziri">You</td></tr>
             <tr><td>Your own phone app</td><td>Extra cost, or not offered</td><td class="ziri">Included, listed under your own name</td></tr>
@@ -268,56 +293,9 @@ footer a { color: var(--muted); }
       </div>
     </section>
 
-    <section class="block" id="features">
-      <h2 class="title">Features</h2>
-      <div class="features">
-        <div class="card built">
-          <span class="pill built">Built and running on a test site</span>
-          <ul>
-            <li>Fan accounts with email sign-in codes, profiles, friends and blocking</li>
-            <li>Separate safety rules for fans under 13, 13 to 17, and adults</li>
-            <li>Creator and fan posts with photos and video, comments and likes</li>
-            <li>Automatic checks on uploaded photos and video before they go live</li>
-            <li>Protected video playback</li>
-            <li>Events with "I'm going", who's going, and change and cancel notices, in each fan's own time zone</li>
-            <li>Fan profile photos, checked before anyone else sees them</li>
-          </ul>
-        </div>
-        <div class="card">
-          <span class="pill r1">Release 1</span>
-          <ul>
-            <li>Launch button and a friendly setup screen</li>
-            <li>"Try it on your computer" mode</li>
-            <li>Creator dashboard on the web and phone</li>
-            <li>Screens that update on their own, and phone alerts fans choose</li>
-            <li>Fan search, with a setting to stay out of it</li>
-            <li>Topic boards, and fan pages fans make their own</li>
-            <li>One-link page for your bio</li>
-            <li>Stripe checkout: downloads, discount codes, add-ons and upsells</li>
-            <li>Star reviews, and a page where fans get what they bought</li>
-            <li>Monthly memberships, with tiers you choose</li>
-            <li>Fan email list, with a free download for joining</li>
-            <li>Automatic emails, emails to some fans only, and importing your list from other tools</li>
-            <li>Reporting on everything, a review queue and suspensions</li>
-            <li>Native iPhone and Android apps, with guides</li>
-          </ul>
-        </div>
-        <div class="card">
-          <span class="pill r2">Release 2</span>
-          <ul>
-            <li>Video courses sold one at a time, as a package or as a series, with lessons that unlock over time, quizzes, certificates and payment plans</li>
-            <li>Paid one-on-one calls with Google Calendar sync</li>
-            <li>Merch, shipped yourself or printed on demand through your own Printful</li>
-            <li>Private analytics: totals only, no tracking cookies</li>
-            <li>Optional text messages to fans</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
     <section class="block" id="how">
       <h2 class="title">How it works</h2>
-      <h3>Setup: about 15 minutes, no coding</h3>
+      <h3>Setup takes about 15 minutes and no coding</h3>
       <ol class="steps">
         <li><b>Create free accounts</b><span>Sign up for AWS and Stripe, if you don't have them</span><em>5 to 10 min</em></li>
         <li><b>Press Launch</b><span>On the Ziri site</span><em>1 click</em></li>
@@ -325,8 +303,8 @@ footer a { color: var(--muted); }
         <li><b>Open your setup link</b><span>Name, logo, photos, colours, social links, Stripe and a monthly spending limit</span><em>5 min</em></li>
         <li><b>Share your link</b><span>Put it in your bio and start selling</span><em>Done</em></li>
       </ol>
-      <p class="note">No servers to manage, nothing to install, no code. Updates arrive as one tap on your setup screen. Your own domain and your iPhone and Android apps come with step-by-step guides.</p>
-      <p>Everything runs on pay-as-you-go AWS services in your own account. They sit idle at almost no cost when nobody is visiting and grow automatically when you go viral. Small creators pay a few dollars a month, and the spending limit you set keeps the bill from surprising you. Nobody in between ever sees your fans, money or content, and nobody can switch your app off.</p>
+      <p class="note">You don't manage servers or write code. Updates install with one tap on your setup screen. Guides walk you through adding your own domain and publishing your iPhone and Android apps.</p>
+      <p>Everything runs on pay-as-you-go AWS services in your own account. They cost almost nothing when nobody is visiting and scale up on their own when you go viral. Small creators pay a few dollars a month, and the spending limit you set keeps the bill predictable. Your fans, money and content stay in your own accounts, and nobody else can switch your app off.</p>
     </section>
 
     <section class="block" id="meet">
@@ -334,16 +312,16 @@ footer a { color: var(--muted); }
       <div class="story">
         <img src="docs/assets/ziri-banner.jpg" alt="Ziri the firefly glowing in the night sky" width="1792" height="592" loading="lazy">
         <div class="text">
-          <p>Ziri is a little firefly who glows her own way. Every time she starts to shine, someone puts her in a jar: a platform that owns her light, takes a cut of every glow and decides who gets to see it. One day Ziri breaks out and finds her own sky, where her light is hers and her friends can find her anytime.</p>
-          <p>Ziri, the platform, is that sky for creators: free, open source, and yours to keep.</p>
-          <p><b style="color: var(--glow)">Help keep Ziri glowing.</b> Ziri is free and always will be. If it helps you, you can give a small donation (coming soon), or simply <a href="#top">repost the Ziri video</a>. Either one helps more creators find their own sky.</p>
+          <p>Ziri is a little firefly. Every time she starts to shine, someone puts her in a jar. The jar is a platform that owns her light, takes a cut of every glow and decides who sees it. One day she breaks out and finds her own sky, where her light is hers and her friends can always find her.</p>
+          <p>Ziri the platform gives creators that sky. It's free and open source, and it stays yours.</p>
+          <p><b style="color: var(--glow)">Help keep Ziri glowing.</b> Ziri will always be free. If it helps you, you can make a small donation once donations open, or <a href="#top">repost the Ziri video</a>. Both help more creators find it.</p>
         </div>
       </div>
     </section>
 
     <section class="closing">
       <h2 class="title">Find your own sky in 2027</h2>
-      <p style="margin: 0 auto; color: var(--muted);">Get one email when Ziri launches. Nothing else.</p>
+      <p style="margin: 0 auto; color: var(--muted);">We'll email you when Ziri launches, and that's all we'll send.</p>
       <form class="signup" data-signup novalidate>
         <div class="fields">
           <div><label for="fn2">First name (optional)</label><input id="fn2" name="firstName" autocomplete="given-name" maxlength="50" placeholder="Sam"></div>

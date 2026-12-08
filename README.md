@@ -3,10 +3,9 @@
 </p>
 
 <p align="center">
-  <b>A free, open-source alternative to Kajabi and Stan Store.</b><br>
-  <b>Your audience. Your data. No algorithm. No subscription cost.</b><br>
-  Your own website and phone app to sell to fans and build a community.<br>
-  No monthly fee. No cut of your sales. No platform that can change the rules on you.
+  <b>A free, open-source alternative to Kajabi, Stan Store and Patreon.</b><br>
+  Your own website and phone apps to sell to fans and run your community.<br>
+  No monthly fee and no cut of your sales. Move your fans over in one step, for free.
 </p>
 
 <p align="center">
@@ -30,87 +29,71 @@
 </p>
 
 <p align="center">
-  <a href="#the-problem">The problem</a> ·
-  <a href="#why-ziri">Why Ziri</a> ·
+  <a href="#move-to-ziri-in-one-step-for-free">Move to Ziri</a> ·
   <a href="#features">Features</a> ·
+  <a href="#why-ziri">Why Ziri</a> ·
   <a href="#how-it-works">How it works</a>
 </p>
 
 ---
 
+## Move to Ziri in one step, for free
+
+*Planned for launch in 2027.*
+
+When Ziri launches, you'll be able to move from the platform you use now in one step. It costs nothing, and your fans come with you.
+
+| What moves | How |
+|---|---|
+| Your fans | Their accounts and email addresses, with each fan's email choices kept |
+| What they bought | Fans keep the downloads, courses and memberships they already paid for |
+| Their subscriptions | Where cards can move, paying fans keep paying with nothing to do. Everyone else restarts with one tap, timed so nobody pays twice |
+| Your content | Your posts, downloads and courses, lessons included |
+
+**Supported first:** Substack, Patreon, Stan Store, Gumroad, Kajabi, Teachable, Thinkific, Podia and Mailchimp. Any other platform works through a CSV file.
+
+## Features
+
+Everything here is planned for the first release in 2027.
+
+- **Your own website and phone apps.** A website plus iPhone and Android apps, listed under your name.
+- **Courses.** Sell them one at a time, as a package or series, or inside a membership. Lessons can open up over time, with quizzes, certificates and payment plans.
+- **Memberships.** Monthly or yearly, with tiers you choose. Members get the posts, events and boards you mark for them.
+- **Sales through your own Stripe.** Downloads, discount codes, add-ons and upsells. The money goes straight to your Stripe account.
+- **Your email list.** Automatic emails, sends to chosen groups of fans, scheduled sends, and imports from the tool you use now.
+- **A fan community.** Posts, comments, likes and friends. Topic boards, fan search, and fan pages each fan makes their own.
+- **Events.** Concerts, live streams, meet and greets and drops. Fans tap "I'm going" and see who else is.
+- **Live updates.** Screens update on their own. Each fan picks which phone notifications they get.
+- **One link for your bio.** A single page that leads fans to everything you offer.
+- **Safety tools.** Every photo and video is checked automatically. Fans can report anything, and you work through a review queue. Fans under 13 and fans 13 to 17 have their own rules.
+- **Your data stays yours.** Everything lives in your own AWS account. Analytics show totals only and use no tracking cookies.
+
+Coming after launch: paid one-on-one calls and merch.
+
+**Status:** in development. Nothing is live yet. Launch is planned for 2027.
+
 ## The problem
 
-Once you get popular as a creator, your world ends up scattered. Short videos live on one app, long videos on another, courses on a course site, merch in a separate shop, paid content behind yet another subscription, and your community somewhere else again. Each platform owns a slice of your audience, takes its own fee and decides who sees your work.
+As creators grow, their work ends up spread across many apps. Videos are on one, courses on another, and merch, paid posts and the community each live somewhere else. Every app takes its own fee and controls who sees your work.
 
-Your fans have to chase you across all of them, and you never really get to know them in one place.
-
-**Ziri brings everything together in one place that's yours:**
-
-| What | In Ziri |
-|---|---|
-| Courses | Self-paced video lessons fans buy once and keep |
-| Merch | Shipped by you, or printed on demand |
-| Long and short videos | Posted once, in your own app |
-| Paid content | Downloads, members-only posts and monthly memberships |
-| Calls and events | One-on-one paid calls, concerts, live streams and meet and greets |
-| Your community | Fans comment, like, post, make friends and show up for your events |
-| Your email list | Reach fans directly, with no algorithm in between |
+Your fans have to follow you from app to app, and you never get to know them in one place. Ziri puts all of it in one place that you own.
 
 ## Why Ziri
 
-Creators pay every month to rent a storefront on someone else's platform, and that platform owns the relationship with their fans. Ziri flips that: every creator runs their own copy.
+On most platforms you pay every month, and the platform owns your relationship with your fans. With Ziri you run your own copy, in your own AWS account.
 
 | | Typical creator platform | Ziri |
 |---|---|---|
-| Monthly fee | Yes, often rising with your success | None. You pay only AWS running costs, with a cap you set |
+| Monthly fee | Yes, and it often rises as you grow | None. You pay only AWS running costs, with a cap you set |
 | Cut of your sales | Some platforms take one | None. Payments go straight to your own Stripe |
 | Who owns your fans and content | The platform | You |
 | Your own phone app | Extra cost, or not offered | Included, listed under your own name |
 | Can be shut down or changed under you | Yes | No. It runs in your own account |
 | Source code | Closed | Open once released |
 
-## Features
-
-**Built and running on a test site**
-
-- [x] Fan accounts with email sign-in codes, profiles, friends and blocking
-- [x] Separate safety rules for fans under 13, 13 to 17, and adults
-- [x] Creator and fan posts with photos and video, comments and likes
-- [x] Automatic checks on uploaded photos and video before they go live
-- [x] Protected video playback
-- [x] Events: concerts, live streams, meet and greets and drops, with "I'm going", who's going, change and cancel notices, all in each fan's own time zone
-- [x] Fan profile photos, checked before anyone else sees them
-- [x] A command-line tool for the creator to post and run events
-
-**Release 1**
-
-- [ ] Launch button and a friendly setup screen: name, logo, photos, colours, social links
-- [ ] "Try it on your computer" mode before launching
-- [ ] Creator dashboard on the web and phone
-- [ ] Screens that update on their own, and phone alerts each fan chooses
-- [ ] Fan search, with a setting to stay out of it
-- [ ] Topic boards where fans meet, and fan pages they can make their own
-- [ ] One-link page for your bio
-- [ ] Stripe checkout: digital downloads, discount codes, checkout add-ons and upsells
-- [ ] Star reviews from buyers, and a page where fans see and download what they bought
-- [ ] Monthly memberships, with tiers you choose, for members-only posts, events and community
-- [ ] Fan email list, with a free download for joining
-- [ ] Automatic email series, emails to some fans only, scheduled sends, and importing your list from Mailchimp, Klaviyo, Kajabi or Stan Store
-- [ ] Community safety: reporting on every post, comment and profile, a review queue, suspensions, data export and deletion
-- [ ] Native iPhone and Android apps, with step-by-step guides
-- [ ] Landing page with running costs explained, guides and videos
-
-**Release 2**
-
-- [ ] Video courses sold one at a time, as a package or as a series, with lessons that unlock over time, quizzes, certificates and payment plans
-- [ ] Paid one-on-one calls with Google Calendar sync
-- [ ] Merch, shipped yourself or printed on demand through your own Printful
-- [ ] Private analytics: totals only, no tracking cookies, no per-fan trail, plus the sales each newsletter brings in
-- [ ] Optional text messages to fans, paid per message
-
 ## How it works
 
-### Setup: about 15 minutes, no coding
+### Setup takes about 15 minutes and no coding
 
 ```mermaid
 flowchart LR
@@ -127,11 +110,11 @@ flowchart LR
 |---|---|---|
 | 1. Accounts | Sign up for AWS and Stripe, if you don't have them | 5 to 10 min |
 | 2. Launch | Press the Launch button on the Ziri site | 1 click |
-| 3. Approve | AWS shows what it will build in your account; press Create | 1 click, then about 10 min of waiting |
-| 4. Set up | Open your private setup link: add your name, logo, photos, colours and social links, paste your Stripe key, set a monthly spending limit | 5 min |
+| 3. Approve | AWS shows what it will build in your account. Press Create | 1 click, then about 10 min of waiting |
+| 4. Set up | Open your private setup link. Add your name, logo, photos, colours and social links, paste your Stripe key and set a monthly spending limit | 5 min |
 | 5. Share | Put your new link in your bio | Done |
 
-The Launch button and setup screen are being built for release 1. No servers to manage, nothing to install, no code. Updates arrive as one tap on your setup screen. Optional extras, like your own domain and your iPhone and Android apps, come with step-by-step guides.
+You don't manage servers or write code. Updates install with one tap on your setup screen. Guides walk you through adding your own domain and publishing your iPhone and Android apps.
 
 ### What runs in your own AWS account
 
@@ -164,19 +147,19 @@ flowchart TB
     style AWS fill:#16224a,stroke:#f3e37a,color:#f3e37a
 ```
 
-Every part is a pay-as-you-go AWS service that sits idle at almost no cost when nobody is visiting and grows automatically when you go viral. There is no server running around the clock. Small creators pay a few dollars a month, and the spending limit you set keeps the bill from surprising you.
+Every part is a pay-as-you-go AWS service. It costs almost nothing when nobody is visiting and scales up on its own when you go viral. No server runs around the clock. Small creators pay a few dollars a month, and the spending limit you set keeps the bill predictable.
 
-Nobody in between ever sees your fans, money or content, and nobody can switch your app off.
+Your fans, money and content stay in your own accounts, and nobody else can switch your app off.
 
-**Ages.** Every site asks for birth month and year. Fans under 13 can't sign up until real parent approval exists. Teens can buy, and a parent can require approval. Fans under 18 always need parent approval to book a call. No marketing email goes to fans under 13.
+**Ages.** Every site asks fans for their birth month and year. Fans under 13 can't sign up until parent approval is built. Teens can buy, and a parent can require approval first. Fans under 18 always need a parent's approval to book a call. Fans under 13 never get marketing email.
 
 ## Meet Ziri
 
-Ziri is a little firefly who glows her own way. Every time she starts to shine, someone puts her in a jar: a platform that owns her light, takes a cut of every glow and decides who gets to see it. One day Ziri breaks out and finds her own sky, where her light is hers and her friends can find her anytime.
+Ziri is a little firefly. Every time she starts to shine, someone puts her in a jar. The jar is a platform that owns her light, takes a cut of every glow and decides who sees it. One day she breaks out and finds her own sky, where her light is hers and her friends can always find her.
 
-Ziri, the platform, is that sky for creators: free, open source, and yours to keep.
+Ziri the platform gives creators that sky. It's free and open source, and it stays yours.
 
-**Help keep Ziri glowing.** Ziri is free and always will be. If it helps you, you can give a small donation (coming soon), or simply repost the [Ziri video](https://getziri.com). Either one helps more creators find their own sky.
+**Help keep Ziri glowing.** Ziri will always be free. If it helps you, you can make a small donation once donations open, or repost the [Ziri video](https://getziri.com). Both help more creators find it.
 
 ---
 
