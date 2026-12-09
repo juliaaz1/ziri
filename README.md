@@ -5,7 +5,7 @@
 <p align="center">
   <b>A free, open-source alternative to Kajabi, Stan Store and Patreon.</b><br>
   Your own website and phone apps to sell to fans and run your community.<br>
-  No monthly fee and no cut of your sales. Move your fans over in one step, for free.
+  Ziri takes no fees: no monthly plan and no cut of your sales. You pay only your own server costs, usually a few dollars a month. Move your fans over in one step, for free.
 </p>
 
 <p align="center">
@@ -55,6 +55,18 @@ On most platforms you pay every month, and the platform owns your relationship w
 | Your own phone app | Extra cost, or not offered | Included, listed under your own name |
 | Can be shut down or changed under you | Yes | No. It runs in your own account |
 | Source code | Closed | Open once released |
+
+### What you pay
+
+Other platforms charge a monthly plan or a share of every sale. Ziri charges nothing. Your only bill is AWS, for the servers your own app uses, at AWS's own prices.
+
+| Fans active in a month | Kajabi plan | Ziri, estimated AWS cost |
+|---|---|---|
+| 1,000 | $179 a month | About $5 a month |
+| 10,000 | $249 a month | About $45 to $70 a month |
+| 100,000 | $499 a month | About $260 to $520 a month |
+
+Patreon, Substack and Gumroad take around 10% of what your fans pay. Ziri takes 0%; only the usual card fees from your payment provider apply. Kajabi prices are its monthly plans as of December 2026. Ziri costs are our estimates for launch, with photo and video sharing turned on; they are lowest for adults-only communities and highest when fans post their own videos.
 
 ## How it works
 
