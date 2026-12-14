@@ -91,7 +91,9 @@ flowchart LR
 | 4. Set up | Open your private setup link. Add your name, logo, photos, colours and social links, paste your Stripe key and set a monthly spending limit | 5 min |
 | 5. Share | Put your new link in your bio | Done |
 
-You don't manage servers or write code. Updates install with one tap on your setup screen. Guides walk you through adding your own domain and publishing your iPhone and Android apps.
+You don't manage servers or write code. Updates are signed by the Ziri project and install with one tap on your setup screen. Security fixes install on their own overnight, and if an update ever fails, your site goes back to how it was. Guides walk you through adding your own domain and publishing your iPhone and Android apps.
+
+**Want a hand? Ask your AI assistant.** Ziri comes with a launch helper for AI assistants such as ChatGPT or Claude. It walks you through making your AWS account, pressing Launch, adding your domain's email records and setting your spending alert. If your assistant is connected to AWS's own toolkit for AI assistants, it can check each step in your account for you. If not, it gives you the commands to run. You type every password and code yourself, and it asks before it changes anything in your AWS account.
 
 ### What runs in your own AWS account
 
