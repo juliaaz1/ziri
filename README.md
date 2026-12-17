@@ -76,7 +76,7 @@ Patreon, Substack and Gumroad take around 10% of what your fans pay. Ziri takes 
 flowchart LR
     A["Step 1<br/>Create free accounts<br/>AWS and Stripe"] --> B["Step 2<br/>Press Launch<br/>on the Ziri site"]
     B --> C["Step 3<br/>Approve on AWS's page<br/>AWS builds your site<br/>in about 10 minutes"]
-    C --> D["Step 4<br/>Open your setup link<br/>name, logo, photos, colours,<br/>socials, Stripe, spending limit"]
+    C --> D["Step 4<br/>Open your setup link<br/>name, logo, photos, colors,<br/>socials, Stripe, spending limit"]
     D --> E["Step 5<br/>Share your link<br/>and start selling"]
     classDef glow fill:#0f1a3a,stroke:#c6f36b,color:#f3f7e0,stroke-width:2px
     linkStyle default stroke:#f3e37a,stroke-width:2px
@@ -88,7 +88,7 @@ flowchart LR
 | 1. Accounts | Sign up for AWS and Stripe, if you don't have them | 5 to 10 min |
 | 2. Launch | Press the Launch button on the Ziri site | 1 click |
 | 3. Approve | AWS shows what it will build in your account. Press Create | 1 click, then about 10 min of waiting |
-| 4. Set up | Open your private setup link. Add your name, logo, photos, colours and social links, paste your Stripe key and set a monthly spending limit | 5 min |
+| 4. Set up | Open your private setup link. Add your name, logo, photos, colors and social links, paste your Stripe key and set a monthly spending limit | 5 min |
 | 5. Share | Put your new link in your bio | Done |
 
 You don't manage servers or write code. Updates are signed by the Ziri project and install with one tap on your setup screen. Security fixes install on their own overnight, and if an update ever fails, your site goes back to how it was. Guides walk you through adding your own domain and publishing your iPhone and Android apps.
