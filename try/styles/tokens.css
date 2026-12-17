@@ -1,0 +1,165 @@
+/* Generated from style/tokens.json by style/build-tokens.mjs. Do not edit. */
+
+:root {
+  --accent: #3a4fd0;
+  --font-sans: "Manrope", "Manrope Fallback", system-ui, sans-serif;
+  --font-mono: "Overpass Mono", ui-monospace, monospace;
+}
+
+:root, [data-style="white"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --panel: #f5f5f5;
+  --raised: #f5f5f5;
+  --line: #e3e3e3;
+  --text: #2e2d2d;
+  --text-body: #4a4a4a;
+  --text-2: #696969;
+  --text-3: #696969;
+  --on-accent: #ffffff;
+  --link: var(--accent);
+  --button-bg: #2e2d2d;
+  --button-text: #ffffff;
+  --button-2-bg: #f5f5f5;
+  --button-2-text: #2e2d2d;
+  --radius-button: 0;
+  --radius-media: 0;
+  --radius-badge: 0;
+  --type-headline-size: 34px;
+  --type-headline-weight: 300;
+  --type-headline-family: var(--font-sans);
+  --type-headline-tracking: -0.018em;
+  --type-post-title-size: 19px;
+  --type-post-title-weight: 500;
+  --type-post-title-family: var(--font-sans);
+  --type-body-size: 15px;
+  --type-body-weight: 400;
+  --type-body-family: var(--font-sans);
+  --type-name-size: 15px;
+  --type-name-weight: 600;
+  --type-name-family: var(--font-sans);
+  --type-row-heading-size: 18px;
+  --type-row-heading-weight: 500;
+  --type-row-heading-family: var(--font-sans);
+  --type-button-size: 14px;
+  --type-button-weight: 600;
+  --type-button-family: var(--font-sans);
+  --type-link-size: 14px;
+  --type-link-weight: 600;
+  --type-link-family: var(--font-sans);
+  --type-video-title-size: 14px;
+  --type-video-title-weight: 400;
+  --type-video-title-family: var(--font-sans);
+  --type-badge-size: 12px;
+  --type-badge-weight: 600;
+  --type-badge-family: var(--font-sans);
+  --type-detail-size: 12px;
+  --type-detail-weight: 400;
+  --type-detail-family: var(--font-mono);
+  --type-duration-size: 12px;
+  --type-duration-weight: 400;
+  --type-duration-family: var(--font-mono);
+  --type-small-size: 14px;
+  --type-small-weight: 400;
+  --type-small-family: var(--font-sans);
+  --type-nav-size: 13px;
+  --type-nav-weight: 400;
+  --type-nav-family: var(--font-sans);
+  --type-panel-text-size: 14px;
+  --type-panel-text-weight: 400;
+  --type-panel-text-family: var(--font-sans);
+  --type-shop-line-size: 14px;
+  --type-shop-line-weight: 400;
+  --type-shop-line-family: var(--font-sans);
+}
+
+[data-style="dark"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --panel: #232323;
+  --raised: #414141;
+  --line: rgba(128, 128, 128, 0.4);
+  --text: #ffffff;
+  --text-body: rgba(255, 255, 255, 0.702);
+  --text-2: rgba(255, 255, 255, 0.702);
+  --text-3: rgba(255, 255, 255, 0.502);
+  --on-accent: #ffffff;
+  --link: var(--text);
+  --button-bg: #ffffff;
+  --button-text: #000000;
+  --button-2-bg: rgba(128, 128, 128, 0.4);
+  --button-2-text: #ffffff;
+  --radius-button: 4px;
+  --radius-media: 4px;
+  --radius-badge: 2px;
+  --type-headline-size: 32px;
+  --type-headline-weight: 300;
+  --type-headline-family: var(--font-sans);
+  --type-headline-tracking: -0.012em;
+  --type-post-title-size: 19px;
+  --type-post-title-weight: 400;
+  --type-post-title-family: var(--font-sans);
+  --type-body-size: 15px;
+  --type-body-weight: 300;
+  --type-body-family: var(--font-sans);
+  --type-name-size: 16px;
+  --type-name-weight: 400;
+  --type-name-family: var(--font-sans);
+  --type-row-heading-size: 18px;
+  --type-row-heading-weight: 400;
+  --type-row-heading-family: var(--font-sans);
+  --type-button-size: 16px;
+  --type-button-weight: 400;
+  --type-button-family: var(--font-sans);
+  --type-link-size: 14px;
+  --type-link-weight: 300;
+  --type-link-family: var(--font-sans);
+  --type-video-title-size: 14px;
+  --type-video-title-weight: 300;
+  --type-video-title-family: var(--font-sans);
+  --type-badge-size: 12px;
+  --type-badge-weight: 400;
+  --type-badge-family: var(--font-sans);
+  --type-detail-size: 13px;
+  --type-detail-weight: 300;
+  --type-detail-family: var(--font-sans);
+  --type-duration-size: 12px;
+  --type-duration-weight: 400;
+  --type-duration-family: var(--font-sans);
+  --type-small-size: 14px;
+  --type-small-weight: 300;
+  --type-small-family: var(--font-sans);
+  --type-nav-size: 14px;
+  --type-nav-weight: 300;
+  --type-nav-family: var(--font-sans);
+  --type-panel-text-size: 14px;
+  --type-panel-text-weight: 300;
+  --type-panel-text-family: var(--font-sans);
+  --type-shop-line-size: 15px;
+  --type-shop-line-weight: 400;
+  --type-shop-line-family: var(--font-sans);
+}
+
+[data-accent="cobalt"] {
+  --accent: #3a4fd0;
+}
+
+[data-accent="indigo"] {
+  --accent: #5546c9;
+}
+
+[data-accent="teal"] {
+  --accent: #1f6b75;
+}
+
+[data-accent="moss"] {
+  --accent: #4d6419;
+}
+
+[data-accent="ochre"] {
+  --accent: #8a5a12;
+}
+
+[data-accent="rose"] {
+  --accent: #a3325f;
+}
